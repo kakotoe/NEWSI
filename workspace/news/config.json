@@ -1,0 +1,15 @@
+{
+  "active_provider": "openai_compatible",
+  "max_items_to_process": 50,
+  "min_score_to_show": 4.0,
+  "output_dir": "output",
+  "providers": {
+    "openai_compatible": {
+      "type": "openai_compatible",
+      "endpoint_url": "https://9router-production-fe36.up.railway.app/v1/chat/completions",
+      "api_key_env": "OPENAI_API_KEY",
+      "model_id": "mimo/mimo-v2.5-pro",
+      "temperature": 0.3
+    }
+  }
+}
